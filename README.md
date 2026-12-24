@@ -1,4 +1,4 @@
-![Nimdal — Crypto, growth & tools](assets/nimdal-banner.png)
+![Nimdal — Crypto, growth & tools](assets/nimdal-octopus-banner.png)
 
 I'm Nimdal, a co-founder of Five Over Two in Seoul. I work in crypto and build tools for the jobs I keep doing by hand.
 
