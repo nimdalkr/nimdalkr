@@ -8,6 +8,5 @@ I'm Nimdal, a co-founder of Five Over Two in Seoul. I work in crypto and build t
 
 | Project | What it does |
 | --- | --- |
-| [NimdalCraft](https://github.com/nimdalkr/nimdalcraft) | Composes open-source projects into runnable SaaS stacks for AI coding workflows. |
 | [DamaCapture](https://github.com/nimdalkr/damacapture) | Captures and edits screenshots on Windows. |
 | [Clamshell Toggle](https://github.com/nimdalkr/clamshell-toggle) | Toggles lid-close sleep on battery from the macOS menu bar. |
