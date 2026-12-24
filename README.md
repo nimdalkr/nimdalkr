@@ -11,7 +11,7 @@ I'm Nimdal, a co-founder of Five Over Two in Seoul. I work in crypto and build t
 
 ## Links
 
-<p>
+<p align="center">
   <a href="https://nimdal.xyz/en"><img src="assets/portfolio-link-card.png" width="264" alt="Nimdal's portfolio at nimdal.xyz"></a>
   <a href="https://fiveovertwo.xyz/"><img src="assets/fot-link-card.png" width="264" alt="Five Over Two website at fiveovertwo.xyz"></a>
   <a href="https://x.com/0xnimdal"><img src="assets/twitter-link-card.png" width="264" alt="Nimdal on X (Twitter), @0xnimdal"></a>
